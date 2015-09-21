@@ -2,7 +2,7 @@ If you can't wait for the official skin update in Kodi add-on repository, you ca
 
 * Switch to the "Confluence" skin in Settings.
 
-* Uninstall "Nebula" from installed Addons.
+* Uninstall "Chroma" from installed Addons.
 
 * Close Kodi.
 
