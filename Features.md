@@ -1,7 +1,7 @@
 * PleXBMC - https://github.com/hippojay/plugin.video.plexbmc
 * Custom home items: Script.skinshortcuts - http://forum.xbmc.org/showthread.php?tid=178294
 * CdArt for Movies, TV Series, MusicVideos: Artwork Downloader - http://wiki.xbmc.org/index.php?title=Add-on:Artwork_Downloader
-* CdArt for Music: CdArt Manager - http://wiki.xbmc.org/index.php?title=Add-on:CdART_Manager
+* CdArt for Music: Skin Helper Service - http://forum.kodi.tv/showthread.php?tid=235676
 * ClearArt and ClearLogo for Movies, TV Series, MusicVideos: Artwork Downloader - http://wiki.xbmc.org/index.php?title=Add-on:Artwork_Downloader
 * ClearArt and ClearLogo for Music: CdArt Manager - http://wiki.xbmc.org/index.php?title=Add-on:CdART_Manager
 * Extra Fanart for Movies, TV Series, MusicVideos: Artwork Downloader - http://wiki.xbmc.org/index.php?title=Add-on:Artwork_Downloader
@@ -15,5 +15,6 @@
 * VideoExtras - http://wiki.xbmc.org/index.php?title=Add-on:VideoExtras
 * Random fanart for Home items: Script Grab Fanart - https://github.com/robweber/script.grab.fanart/
 * Live TV/PVR
+* Backup and Restore of Skin Settings - http://forum.kodi.tv/showthread.php?tid=235676
 * Touch support
 * Mouse support
