@@ -3,7 +3,7 @@
 * CdArt for Movies, TV Series, MusicVideos: Artwork Downloader - http://wiki.xbmc.org/index.php?title=Add-on:Artwork_Downloader
 * CdArt for Music: Skin Helper Service - http://forum.kodi.tv/showthread.php?tid=235676
 * ClearArt and ClearLogo for Movies, TV Series, MusicVideos: Artwork Downloader - http://wiki.xbmc.org/index.php?title=Add-on:Artwork_Downloader
-* ClearArt and ClearLogo for Music: CdArt Manager - http://wiki.xbmc.org/index.php?title=Add-on:CdART_Manager
+* ClearArt and ClearLogo for Music: Skin Helper Service - http://forum.kodi.tv/showthread.php?tid=235676
 * Extra Fanart for Movies, TV Series, MusicVideos: Artwork Downloader - http://wiki.xbmc.org/index.php?title=Add-on:Artwork_Downloader
 * Global Search - http://kodi.wiki/view/Add-on:Global_Search
 * TV Show Next Aired - http://kodi.wiki/view/Add-on:TV_Show_-_Next_Aired
@@ -15,6 +15,6 @@
 * VideoExtras - http://wiki.xbmc.org/index.php?title=Add-on:VideoExtras
 * Random fanart for Home items: Script Grab Fanart - https://github.com/robweber/script.grab.fanart/
 * Live TV/PVR
-* Backup and Restore of Skin Settings - http://forum.kodi.tv/showthread.php?tid=235676
+* Backup and Restore of Skin Settings: Skin Helper Service - http://forum.kodi.tv/showthread.php?tid=235676
 * Touch support
 * Mouse support
