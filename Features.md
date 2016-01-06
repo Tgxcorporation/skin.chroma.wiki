@@ -13,7 +13,7 @@
 * Cinema Vision - http://forum.kodi.tv/showthread.php?tid=231881
 * Music playing screen: Artist Slideshow - http://wiki.xbmc.org/index.php?title=Add-on:Artist_Slideshow
 * VideoExtras - http://wiki.xbmc.org/index.php?title=Add-on:VideoExtras
-* Random fanart for Home items: Script Grab Fanart - https://github.com/robweber/script.grab.fanart/
+* Random fanart for Home items: Skin Helper Service - http://forum.kodi.tv/showthread.php?tid=235676
 * Live TV/PVR
 * Backup and Restore of Skin Settings: Skin Helper Service - http://forum.kodi.tv/showthread.php?tid=235676
 * Touch support
