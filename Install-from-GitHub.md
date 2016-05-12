@@ -1,6 +1,6 @@
 If you can't wait for the official skin update in Kodi add-on repository, you can manually install the latest skin revision from GitHub. Here is how:
 
-* Switch to the "Confluence" skin in Settings.
+* Switch to the "Confluence/Estuary" default skin in Settings.
 
 * Uninstall "Chroma" from installed Addons.
 
@@ -15,7 +15,9 @@ If you can't wait for the official skin update in Kodi add-on repository, you ca
     * OpenELEC -> /storage/.kodi/addons/packages/
     * Windows XP, 7, 8 -> %appdata%\kodi\addons\packages\
 
-- Download the zipped skin for **KODI 16 JARVIS** from https://github.com/Tgxcorporation/skin.chroma/archive/master.zip
+- Download the zipped skin for **KODI 17 KRYPTON** from https://github.com/Tgxcorporation/skin.chroma/archive/master.zip
+
+- Download the zipped skin for **KODI 16 JARVIS** from https://github.com/Tgxcorporation/skin.chroma/archive/jarvis.zip
 
 - Download the zipped skin for **KODI 15 ISENGARD** from https://github.com/Tgxcorporation/skin.chroma/archive/isengard.zip
 
