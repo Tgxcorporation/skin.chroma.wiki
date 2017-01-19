@@ -1,4 +1,4 @@
-* PleXBMC - https://github.com/hippojay/plugin.video.plexbmc
+* PleXBMC - https://github.com/Tgxcorporation/plugin.video.plexbmc
 * Custom home items and widgets: Script.skinshortcuts - http://forum.xbmc.org/showthread.php?tid=178294
 * CdArt for Movies, TV Series, MusicVideos: Artwork Downloader - http://wiki.xbmc.org/index.php?title=Add-on:Artwork_Downloader
 * CdArt for Music: Skin Helper Service - http://forum.kodi.tv/showthread.php?tid=235676
