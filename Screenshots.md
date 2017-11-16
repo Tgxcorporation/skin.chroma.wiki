@@ -1,29 +1,29 @@
-#### Home - Green Theme:
-![](http://i.imgur.com/8ifMwfF.jpg)
+#### Home Horizontal - Green Theme:
+![](https://github.com/Tgxcorporation/skin.chroma/raw/master/screenshots/screenshot01.jpg)
+
+#### Home Vertical - Green Theme:
+![](https://github.com/Tgxcorporation/skin.chroma/raw/master/screenshots/screenshot02.jpg)
 
 #### List View - Indigo Theme:
-![](http://i.imgur.com/0uLCJje.jpg)
+![](https://github.com/Tgxcorporation/skin.chroma/raw/master/screenshots/screenshot03.jpg)
 
 #### Panel View - Amber Theme:
-![](http://i.imgur.com/exKcb3j.jpg)
+![](https://github.com/Tgxcorporation/skin.chroma/raw/master/screenshots/screenshot04.jpg)
 
 #### Banner View - Fuchsia Theme:
-![](http://i.imgur.com/oPm3Kfo.jpg)
+![](https://github.com/Tgxcorporation/skin.chroma/raw/master/screenshots/screenshot05.jpg)
 
 #### Cover Wrap View - Titanium Theme:
-![](http://i.imgur.com/0SapZBb.jpg)
+![](https://github.com/Tgxcorporation/skin.chroma/raw/master/screenshots/screenshot06.jpg)
 
 #### Icons View - Green Theme:
-![](http://i.imgur.com/VkDmfx9.jpg)
+![](https://github.com/Tgxcorporation/skin.chroma/raw/master/screenshots/screenshot07.jpg)
 
 #### Fanart View - Green Theme:
-![](http://i.imgur.com/ZF4lwAn.jpg)
+![](https://github.com/Tgxcorporation/skin.chroma/raw/master/screenshots/screenshot08.jpg)
 
 #### Epg - Green Theme:
-![](http://i.imgur.com/sVmjpMy.jpg)
-
-#### Weather - Green Theme:
-![](http://i.imgur.com/lLqX6RO.jpg)
+![](https://github.com/Tgxcorporation/skin.chroma/raw/master/screenshots/screenshot09.jpg)
 
 #### Video OSD - Green Theme:
-![](http://i.imgur.com/MY1cZNT.jpg)
+![](https://github.com/Tgxcorporation/skin.chroma/raw/master/screenshots/screenshot10.jpg)
